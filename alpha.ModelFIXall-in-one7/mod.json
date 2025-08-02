@@ -1,0 +1,15 @@
+{
+	"Name": "Kzhui HUD helper",
+	"Description": "Kzhui HUD helper",
+	"LoadPriority": 9,
+	"Version": "0.0.4",
+	"Scripts": [
+		{
+			"Path": "MainAbility.nut",
+			"RunOn": "CLIENT",
+			"ClientCallback": {
+				"After": "MainAbility_Init"
+			}
+		}
+	]
+}
